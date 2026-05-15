@@ -31,10 +31,10 @@ A DankMaterialShell launcher plugin that provides quick access to Visual Studio 
 #### Via dms CLI
 ```bash
 # Install the plugin
-dms plugins install vscodeLauncher
+hype plugins install vscodeLauncher
 
 # Restart DMS to load the plugin
-dms restart
+hype restart
 ```
 
 Visit [plugins.danklinux.com](https://plugins.danklinux.com) for the full plugin registry.
